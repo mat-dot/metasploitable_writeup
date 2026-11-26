@@ -5,5 +5,5 @@ Realizei o ataque de um Kali Linux no VirtualBox conectado a mesma rede (interna
 
 ## Reconhecimento
 
-Comecei rodando um nmap para descobrir as portas abertas e quais servicos estao rodando                                                          
+Comecei rodando um nmap para descobrir as portas abertas e quais servicos estao rodando:                                                          
 ``` nmap -sV <ip_do_metasploitable> ```
