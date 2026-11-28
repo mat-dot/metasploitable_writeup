@@ -9,4 +9,5 @@ Comecei rodando um nmap para descobrir as portas abertas e quais servicos estao 
 ``` nmap -sV <ip_do_metasploitable> ```
 
 Com isso foi possivel identificar diversas portas abertas:
+
 <img width="1246" height="591" alt="image" src="https://github.com/user-attachments/assets/049dda61-e63d-43cf-977f-bf41f75a2adf" />
