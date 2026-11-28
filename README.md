@@ -40,10 +40,15 @@ Visando fazer uma enumeracao rápida e automatizada do SMB, irei utilizar a ferr
 
 <img width="287" height="579" alt="image" src="https://github.com/user-attachments/assets/17b9817b-8029-4f0f-ae78-5f0233083d61" />
 
+utlizando essa lista como base fiz um ataque de password spraying contra alguns deles:
+
+<img width="1280" height="504" alt="image" src="https://github.com/user-attachments/assets/37c69240-c5c3-4668-afe3-0003863e75b0" />
+
+
 ### Nmap
 
 Apenas utilizando o nmap é possivel verificar várias vulnerabilidades para explorar:          
-```nmap -sV -sC 192.168.50.10```                                                                                
+`nmap -sV -sC 192.168.50.10`                                                                              
 com a flag -sC, o nmap agora utiliza uma serie de scripts.
 
 Com isso descobri que o ftp aceita acesso anônimo:
